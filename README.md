@@ -9,9 +9,9 @@ I build software that has to be correct. My first industry job was control compo
  
 | Project | What it shows | Status |
 |---|---|---|
-| **Power grid security assessment** | A simulated distribution grid with a formal risk assessment following IEC 62443-3-2: zones, conduits and target security levels | In progress |
-| **OT protocol lab** | Modbus TCP and OPC UA traffic in a small simulated plant, with detection rules for unsafe commands | Planned |
-| **Daily problem solving** | Solved problems in numerical methods, optimisation and power systems, one commit per problem | Ongoing |
+| **Industrial automation labs** | Simulated processes with HMI dashboards: energy monitoring for pumps, multi-site MQTT with TLS, PID control | In progress |
+| **Power grid security assessment** | A simulated distribution grid with a formal risk assessment following IEC 62443-3-2: zones, conduits and target security levels | Planned |
+| **Daily problem solving** | Solved problems in numerical methods, optimisation and power systems | Ongoing |
  
 ## Background
  
